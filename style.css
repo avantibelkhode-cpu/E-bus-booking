@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+header, footer {
+  background: #0077cc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.search-box, main, form, .filters, #seat-map {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #0077cc;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fa3;
+}
+
+.filters {
+  max-width: 200px;
+  float: left;
+}
+
+.bus-card {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+}
+
+.bus-card button {
+  width: auto;
+  margin-top: 5px;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 50px);
+  gap: 10px;
+  justify-content: center;
+}
+
+.seat {
+  background: #eee;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.seat.available { background: #eee; }
+.seat.selected { background: #0077cc; color: white; }
+.seat.booked { background: #999; cursor: not-allowed; }
+
+.hidden { display: none; }
+
+.payment-form {
+  max-width: 400px;
+  margin: auto;
+}

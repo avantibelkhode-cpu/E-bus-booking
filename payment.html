@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><h1>Payment</h1><img src="WhatsApp Image 2025-09-30 at 11.39.26_ef9ea0c4.jpg" alt="WhatsApp Image 2025-09-30 at 11.39.26_ef9ea0c4.jpg" width="400"></header>
+
+  <form id="paymentForm" class="payment-form">
+    <h2>Checkout</h2>
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="cardNumber" placeholder="Card Number" required>
+    <input type="text" id="expiry" placeholder="MM/YY" required>
+    <input type="text" id="cvv" placeholder="CVV" required>
+
+    <select id="method" required>
+      <option value="">Select Payment Method</option>
+      <option value="card">Credit/Debit Card</option>
+      <option value="upi">UPI</option>
+      <option value="netbanking">Net Banking</option>
+    </select>
+
+    <button type="submit">Pay Now</button>
+  </form>
+
+  <section id="ticket" class="hidden">
+    <h2>Booking Confirmed!</h2>
+    <p id="ticketDetails"></p>
+  </section>
+</body>
+</html>
